@@ -1,0 +1,43 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Logs
+*.log
+server_log.txt
+build_log.txt
+build_output.txt
+compile_result.txt
+maven.log
+maven_compile_log.txt
+.mvn_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build files
+apache-maven-3.9.6/
+maven.zip
+
+# Other directories (keep only backend source)
+backend-repo/
+frontend-repo/
+loan-manager-master/
